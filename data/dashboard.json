@@ -3,15 +3,15 @@
   "mode": "simulation",
   "strategy": "apex",
   "execution_status": "ok",
-  "generated_at": "2026-11-29T08:31:14.128163+00:00",
-  "market_as_of": "2026-11-29T08:31:14.014000+00:00",
+  "generated_at": "2026-11-29T08:46:01.567828+00:00",
+  "market_as_of": "2026-11-29T08:46:00.798000+00:00",
   "start_at": "2026-11-22T21:35:48.695000+00:00",
   "initial_eur": 700,
   "data_sources": {
     "quote": {
       "status": "verified",
-      "expected_at": "2026-11-29T08:30:00+00:00",
-      "received_at": "2026-11-29T08:31:14.128059+00:00",
+      "expected_at": "2026-11-29T08:45:00+00:00",
+      "received_at": "2026-11-29T08:46:01.567729+00:00",
       "reference_date": null
     },
     "close": {
@@ -125,6 +125,10 @@
     {
       "expected_at": "2026-11-29T08:30:00+00:00",
       "received_at": "2026-11-29T08:31:14.128059+00:00"
+    },
+    {
+      "expected_at": "2026-11-29T08:45:00+00:00",
+      "received_at": "2026-11-29T08:46:01.567729+00:00"
     }
   ],
   "accounts": {
@@ -162,10 +166,10 @@
     },
     "btc_hold": {
       "cash_eur": 0.0,
-      "value_eur": 675.7347734944875,
-      "pnl_eur": -24.26522650551253,
-      "return_pct": -3.4664609293589326,
-      "max_drawdown_pct": -7.483496712049135,
+      "value_eur": 673.981872500311,
+      "pnl_eur": -26.01812749968893,
+      "return_pct": -3.7168753570984188,
+      "max_drawdown_pct": -7.72349068150629,
       "target_btc_pct": 100
     }
   },
@@ -519,6 +523,17 @@
         "btc_hold": 675.7347734944875
       },
       "quote_received_at": "2026-11-29T08:31:14.128059+00:00"
+    },
+    {
+      "at": "2026-11-29T08:46:00.798000+00:00",
+      "values_eur": {
+        "apex_strict_reentry": 700.0,
+        "apex_estimated_halving": 700.0,
+        "strict": 700.0,
+        "core_or_m28_m84": 700.0,
+        "btc_hold": 673.981872500311
+      },
+      "quote_received_at": "2026-11-29T08:46:01.567729+00:00"
     }
   ],
   "decision": {
@@ -552,8 +567,8 @@
   "monitoring": {
     "status": "ok",
     "message": "Ultimo aggiornamento della simulazione completato.",
-    "source_run_id": 46242944386,
-    "source_url": "https://github.com/Maurantz/quant-5-crypto-bot/actions/runs/46242944386",
-    "last_attempt_at": "2026-11-29T08:30:39Z"
+    "source_run_id": 46244111100,
+    "source_url": "https://github.com/Maurantz/quant-5-crypto-bot/actions/runs/46244111100",
+    "last_attempt_at": "2026-11-29T08:45:31Z"
   }
 }
