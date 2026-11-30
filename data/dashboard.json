@@ -3,34 +3,34 @@
   "mode": "simulation",
   "strategy": "apex",
   "execution_status": "ok",
-  "generated_at": "2026-11-29T21:46:29.659666+00:00",
-  "market_as_of": "2026-11-29T21:46:28.952000+00:00",
+  "generated_at": "2026-11-30T08:31:19.645424+00:00",
+  "market_as_of": "2026-11-30T08:31:18.958000+00:00",
   "start_at": "2026-11-22T21:35:48.695000+00:00",
   "initial_eur": 700,
   "data_sources": {
     "quote": {
       "status": "verified",
-      "expected_at": "2026-11-29T14:15:00+00:00",
-      "received_at": "2026-11-29T21:46:29.659552+00:00",
+      "expected_at": "2026-11-30T08:30:00+00:00",
+      "received_at": "2026-11-30T08:31:19.645302+00:00",
       "reference_date": null
     },
     "close": {
       "status": "verified",
-      "expected_at": "2026-11-23T08:30:00+00:00",
-      "received_at": "2026-11-23T08:31:08.909785+00:00",
-      "reference_date": "2026-11-22"
+      "expected_at": "2026-11-30T08:30:00+00:00",
+      "received_at": "2026-11-30T08:31:17.567757+00:00",
+      "reference_date": "2026-11-29"
     },
     "fx": {
       "status": "verified",
-      "expected_at": "2026-11-23T08:30:00+00:00",
-      "received_at": null,
-      "reference_date": "2026-11-20"
+      "expected_at": "2026-11-30T08:30:00+00:00",
+      "received_at": "2026-11-30T08:31:19.283768+00:00",
+      "reference_date": "2026-11-27"
     },
     "blocks": {
-      "status": "not_required",
-      "expected_at": null,
-      "received_at": null,
-      "reference_date": null
+      "status": "verified",
+      "expected_at": "2026-11-30T08:30:00+00:00",
+      "received_at": "2026-11-30T08:31:19.400318+00:00",
+      "reference_date": "2026-11-28"
     }
   },
   "quote_schedule": [
@@ -137,6 +137,10 @@
     {
       "expected_at": "2026-11-29T14:15:00+00:00",
       "received_at": "2026-11-29T21:46:29.659552+00:00"
+    },
+    {
+      "expected_at": "2026-11-30T08:30:00+00:00",
+      "received_at": "2026-11-30T08:31:19.645302+00:00"
     }
   ],
   "accounts": {
@@ -174,9 +178,9 @@
     },
     "btc_hold": {
       "cash_eur": 0.0,
-      "value_eur": 680.3880850629366,
-      "pnl_eur": -19.611914937063347,
-      "return_pct": -2.801702133866192,
+      "value_eur": 683.1864055996994,
+      "pnl_eur": -16.81359440030064,
+      "return_pct": -2.401942057185806,
       "max_drawdown_pct": -7.72349068150629,
       "target_btc_pct": 100
     }
@@ -564,41 +568,52 @@
         "btc_hold": 680.3880850629366
       },
       "quote_received_at": "2026-11-29T21:46:29.659552+00:00"
+    },
+    {
+      "at": "2026-11-30T08:31:18.958000+00:00",
+      "values_eur": {
+        "apex_strict_reentry": 700.0,
+        "apex_estimated_halving": 700.0,
+        "strict": 700.0,
+        "core_or_m28_m84": 700.0,
+        "btc_hold": 683.1864055996994
+      },
+      "quote_received_at": "2026-11-30T08:31:19.645302+00:00"
     }
   ],
   "decision": {
-    "reference_date": "2026-11-22",
+    "reference_date": "2026-11-29",
     "status": "no_trade",
-    "phase": "defence",
-    "decided_at": "2026-11-23T08:31:08.912827+00:00",
+    "phase": "accumulation",
+    "decided_at": "2026-11-30T08:31:19.407819+00:00",
     "executed_at": null,
-    "reason": "Il rientro in difesa attende la conferma di SMA200, MOM28, MOM84.",
+    "reason": "H2 spento e tendenza breve incompleta. Apex resta in euro.",
     "checks": {
       "above_sma200": false,
       "mom28_positive": false,
       "mom84_positive": false,
-      "weak_week_seen": true
+      "weak_week_seen": null
     },
     "indicators": {
       "mom270_positive": false,
       "mom300_positive": false,
       "mom365_positive": false,
       "h2_positive": false,
-      "sma1400_ratio_pct": null,
-      "sma1400_within_limit": null,
+      "sma1400_ratio_pct": 89.06595676289436,
+      "sma1400_within_limit": true,
       "action": "hold_eur",
       "decisive": [
+        "h2_positive",
         "above_sma200",
-        "mom28_positive",
-        "mom84_positive"
+        "mom28_positive"
       ]
     }
   },
   "monitoring": {
     "status": "ok",
     "message": "Ultimo aggiornamento della simulazione completato.",
-    "source_run_id": 46313957293,
-    "source_url": "https://github.com/Maurantz/quant-5-crypto-bot/actions/runs/46313957293",
-    "last_attempt_at": "2026-11-29T21:45:53Z"
+    "source_run_id": 46382329885,
+    "source_url": "https://github.com/Maurantz/quant-5-crypto-bot/actions/runs/46382329885",
+    "last_attempt_at": "2026-11-30T08:30:42Z"
   }
 }
