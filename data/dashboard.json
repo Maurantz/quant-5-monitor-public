@@ -3,15 +3,15 @@
   "mode": "simulation",
   "strategy": "apex",
   "execution_status": "ok",
-  "generated_at": "2026-12-29T21:12:48.782957+00:00",
-  "market_as_of": "2026-12-29T21:12:45.559000+00:00",
+  "generated_at": "2026-12-30T08:31:06.118032+00:00",
+  "market_as_of": "2026-12-30T08:31:05.739000+00:00",
   "start_at": "2026-11-22T21:35:48.695000+00:00",
   "initial_eur": 700,
   "data_sources": {
     "quote": {
       "status": "verified",
-      "expected_at": "2026-12-29T14:15:00+00:00",
-      "received_at": "2026-12-29T21:12:48.782824+00:00",
+      "expected_at": "2026-12-30T08:30:00+00:00",
+      "received_at": "2026-12-30T08:31:06.117897+00:00",
       "reference_date": null
     },
     "close": {
@@ -34,10 +34,6 @@
     }
   },
   "quote_schedule": [
-    {
-      "expected_at": "2026-12-16T08:30:00+00:00",
-      "received_at": "2026-12-16T08:31:07.302413+00:00"
-    },
     {
       "expected_at": "2026-12-16T08:45:00+00:00",
       "received_at": "2026-12-16T08:46:08.706766+00:00"
@@ -257,6 +253,10 @@
     {
       "expected_at": "2026-12-29T14:15:00+00:00",
       "received_at": "2026-12-29T21:12:48.782824+00:00"
+    },
+    {
+      "expected_at": "2026-12-30T08:30:00+00:00",
+      "received_at": "2026-12-30T08:31:06.117897+00:00"
     }
   ],
   "accounts": {
@@ -294,9 +294,9 @@
     },
     "btc_hold": {
       "cash_eur": 0.0,
-      "value_eur": 566.8513588692128,
-      "pnl_eur": -133.1486411307872,
-      "return_pct": -19.021234447255313,
+      "value_eur": 575.3538661885486,
+      "pnl_eur": -124.64613381145132,
+      "return_pct": -17.806590544493044,
       "max_drawdown_pct": -31.06151119359416,
       "target_btc_pct": 100
     }
@@ -574,61 +574,6 @@
         "btc_hold": 529.8411492082116
       },
       "quote_received_at": "2026-12-15T11:27:20.793222+00:00"
-    },
-    {
-      "at": "2026-12-16T05:01:58.021000+00:00",
-      "values_eur": {
-        "apex_strict_reentry": 700.0,
-        "apex_estimated_halving": 700.0,
-        "strict": 700.0,
-        "core_or_m28_m84": 700.0,
-        "btc_hold": 526.3463212718025
-      },
-      "quote_received_at": "2026-12-16T05:01:58.174733+00:00"
-    },
-    {
-      "at": "2026-12-16T06:59:00.168000+00:00",
-      "values_eur": {
-        "apex_strict_reentry": 700.0,
-        "apex_estimated_halving": 700.0,
-        "strict": 700.0,
-        "core_or_m28_m84": 700.0,
-        "btc_hold": 518.3967807526901
-      },
-      "quote_received_at": "2026-12-16T06:59:01.873699+00:00"
-    },
-    {
-      "at": "2026-12-16T08:31:06.313000+00:00",
-      "values_eur": {
-        "apex_strict_reentry": 700.0,
-        "apex_estimated_halving": 700.0,
-        "strict": 700.0,
-        "core_or_m28_m84": 700.0,
-        "btc_hold": 519.8035915029978
-      },
-      "quote_received_at": "2026-12-16T08:31:07.302413+00:00"
-    },
-    {
-      "at": "2026-12-16T08:46:08.023000+00:00",
-      "values_eur": {
-        "apex_strict_reentry": 700.0,
-        "apex_estimated_halving": 700.0,
-        "strict": 700.0,
-        "core_or_m28_m84": 700.0,
-        "btc_hold": 519.1042622042802
-      },
-      "quote_received_at": "2026-12-16T08:46:08.706766+00:00"
-    },
-    {
-      "at": "2026-12-16T20:16:30.175000+00:00",
-      "values_eur": {
-        "apex_strict_reentry": 700.0,
-        "apex_estimated_halving": 700.0,
-        "strict": 700.0,
-        "core_or_m28_m84": 700.0,
-        "btc_hold": 514.3960803761128
-      },
-      "quote_received_at": "2026-12-16T20:16:30.475416+00:00"
     },
     {
       "at": "2026-12-16T22:13:07.030000+00:00",
@@ -1212,6 +1157,17 @@
         "btc_hold": 566.8513588692128
       },
       "quote_received_at": "2026-12-29T21:12:48.782824+00:00"
+    },
+    {
+      "at": "2026-12-30T08:31:05.739000+00:00",
+      "values_eur": {
+        "apex_strict_reentry": 700.0,
+        "apex_estimated_halving": 700.0,
+        "strict": 700.0,
+        "core_or_m28_m84": 700.0,
+        "btc_hold": 575.3538661885486
+      },
+      "quote_received_at": "2026-12-30T08:31:06.117897+00:00"
     }
   ],
   "decision": {
@@ -1245,8 +1201,8 @@
   "monitoring": {
     "status": "ok",
     "message": "Ultimo aggiornamento della simulazione completato.",
-    "source_run_id": 52614831444,
-    "source_url": "https://github.com/Maurantz/quant-5-crypto-bot/actions/runs/52614831444",
-    "last_attempt_at": "2026-12-29T21:12:12Z"
+    "source_run_id": 52712263538,
+    "source_url": "https://github.com/Maurantz/quant-5-crypto-bot/actions/runs/52712263538",
+    "last_attempt_at": "2026-12-30T08:30:28Z"
   }
 }
